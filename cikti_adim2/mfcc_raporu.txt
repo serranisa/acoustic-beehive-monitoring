@@ -1,0 +1,66 @@
+İşlenecek segment: 7100 | işçi sayısı: 11
+Ayarlar: {'sr': 16000, 'win_s': 10.0, 'n_mfcc': 13, 'n_fft': 1024, 'hop': 512, 'n_mels': 40, 'fmin': 20.0, 'fmax': 8000.0}
+  200/7100 segment | geçen 1.3 dk | kalan ~45.0 dk
+  400/7100 segment | geçen 1.9 dk | kalan ~32.4 dk
+  600/7100 segment | geçen 2.6 dk | kalan ~28.3 dk
+  800/7100 segment | geçen 3.3 dk | kalan ~26.2 dk
+  1000/7100 segment | geçen 4.0 dk | kalan ~24.3 dk
+  1200/7100 segment | geçen 4.6 dk | kalan ~22.8 dk
+  1400/7100 segment | geçen 5.3 dk | kalan ~21.8 dk
+  1600/7100 segment | geçen 6.0 dk | kalan ~20.5 dk
+  1800/7100 segment | geçen 6.6 dk | kalan ~19.5 dk
+  2000/7100 segment | geçen 7.3 dk | kalan ~18.5 dk
+  2200/7100 segment | geçen 7.9 dk | kalan ~17.6 dk
+  2400/7100 segment | geçen 8.5 dk | kalan ~16.7 dk
+  2600/7100 segment | geçen 9.2 dk | kalan ~15.9 dk
+  2800/7100 segment | geçen 9.8 dk | kalan ~15.1 dk
+  3000/7100 segment | geçen 10.5 dk | kalan ~14.4 dk
+  3200/7100 segment | geçen 11.2 dk | kalan ~13.6 dk
+  3400/7100 segment | geçen 11.9 dk | kalan ~12.9 dk
+  3600/7100 segment | geçen 12.6 dk | kalan ~12.2 dk
+  3800/7100 segment | geçen 13.2 dk | kalan ~11.5 dk
+  4000/7100 segment | geçen 13.9 dk | kalan ~10.8 dk
+  4200/7100 segment | geçen 14.5 dk | kalan ~10.0 dk
+  4400/7100 segment | geçen 15.2 dk | kalan ~9.3 dk
+  4600/7100 segment | geçen 15.9 dk | kalan ~8.6 dk
+  4800/7100 segment | geçen 16.5 dk | kalan ~7.9 dk
+  5000/7100 segment | geçen 17.2 dk | kalan ~7.2 dk
+  5200/7100 segment | geçen 17.8 dk | kalan ~6.5 dk
+  5400/7100 segment | geçen 18.6 dk | kalan ~5.9 dk
+  5600/7100 segment | geçen 19.1 dk | kalan ~5.1 dk
+  5800/7100 segment | geçen 19.9 dk | kalan ~4.5 dk
+  6000/7100 segment | geçen 20.1 dk | kalan ~3.7 dk
+  6200/7100 segment | geçen 20.4 dk | kalan ~3.0 dk
+  6400/7100 segment | geçen 20.6 dk | kalan ~2.3 dk
+  6600/7100 segment | geçen 21.1 dk | kalan ~1.6 dk
+  6800/7100 segment | geçen 21.5 dk | kalan ~0.9 dk
+  7000/7100 segment | geçen 21.8 dk | kalan ~0.3 dk
+  7100/7100 segment | geçen 21.9 dk | kalan ~0.0 dk
+
+Toplam pencere: 42600 | özellik sayısı: 26 | hata alan segment: 0
+
+Pencere sayısı (kovan x etiket):
+         ana_arili  ana_arisiz
+hive_id                       
+1            15150        1908
+3             5808         972
+4            13374        1902
+5             2592         894
+
+Sessiz pencere (rms < 0.0001): 0 | kırpılma içeren pencere: 1507
+Özelliklerde NaN/inf: 0
+rms özeti: {'count': 42600.0, 'mean': 0.05619, 'std': 0.0315, 'min': 0.01527, '25%': 0.03639, '50%': 0.05017, '75%': 0.06673, 'max': 0.6014}
+
+Cihaz / kovan / etiket bazında ses seviyesi (rms) ve kırpılma (cihaz etkisi kontrolü):
+                                pencere  rms_ort  rms_std  kirpilan_pencere
+device hive_id label_queenless                                             
+1      4       0                  13374   0.0356   0.0158               406
+               1                   1902   0.0357   0.0207                62
+       5       0                   2592   0.0802   0.0523               109
+               1                    894   0.0590   0.0256                25
+2      1       0                  15150   0.0634   0.0221               491
+               1                   1908   0.0733   0.0208                55
+       3       0                   5808   0.0726   0.0432               331
+               1                    972   0.0687   0.0205                28
+
+Toplam süre: 22.0 dk | Kaydedildi -> C:\Projects\dataset1\cikti_adim2

@@ -1,0 +1,89 @@
+Toplam yüklenen pencere: 42600 | Ham kayıt: 1222 | Özellik sayısı: 26
+
+--- Şema: LOHO | Model: RF ---
+  [kovan_1] (45.8s) Param={'n_estimators': 50, 'max_depth': 6, 'min_samples_leaf': 5} | Pencere F1=0.006, FPR=0.034 | Karar (N=6, th=0.35) F1=0.076, Prec=0.045, Rec=0.237, FPR=0.633, Gecikme=41.9s
+  [kovan_3] (64.3s) Param={'n_estimators': 50, 'max_depth': 6, 'min_samples_leaf': 2} | Pencere F1=0.020, FPR=0.105 | Karar (N=1, th=0.35) F1=0.162, Prec=0.098, Rec=0.460, FPR=0.708, Gecikme=32.3s
+  [kovan_4] (48.2s) Param={'n_estimators': 50, 'max_depth': 6, 'min_samples_leaf': 5} | Pencere F1=0.088, FPR=0.081 | Karar (N=6, th=0.35) F1=0.150, Prec=0.090, Rec=0.445, FPR=0.639, Gecikme=51.8s
+  [kovan_5] (69.6s) Param={'n_estimators': 50, 'max_depth': 6, 'min_samples_leaf': 2} | Pencere F1=0.017, FPR=0.052 | Karar (N=1, th=0.35) F1=0.208, Prec=0.190, Rec=0.229, FPR=0.338, Gecikme=56.3s
+  -> RF tamamlandı (227.8 sn)
+
+--- Şema: LOHO | Model: SVM ---
+  [kovan_1] (53.1s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.006, FPR=0.080 | Karar (N=5, th=0.35) F1=0.053, Prec=0.033, Rec=0.133, FPR=0.488, Gecikme=62.3s
+  [kovan_3] (188.5s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.143, FPR=0.658 | Karar (N=3, th=0.35) F1=0.252, Prec=0.145, Rec=0.969, FPR=0.960, Gecikme=17.0s
+  [kovan_4] (88.5s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.209, FPR=0.812 | Karar (N=1, th=0.35) F1=0.221, Prec=0.125, Rec=0.979, FPR=0.977, Gecikme=10.4s
+  [kovan_5] (199.0s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.387, FPR=0.701 | Karar (N=5, th=0.35) F1=0.410, Prec=0.258, Rec=1.000, FPR=0.993, Gecikme=10.0s
+  -> SVM tamamlandı (529.2 sn)
+
+--- Şema: LODO | Model: RF ---
+  [cihaz_1] (29.4s) Param={'n_estimators': 50, 'max_depth': 6, 'min_samples_leaf': 2} | Pencere F1=0.003, FPR=0.004 | Karar (N=1, th=0.35) F1=0.070, Prec=0.125, Rec=0.049, FPR=0.060, Gecikme=81.0s
+  [cihaz_2] (24.3s) Param={'n_estimators': 50, 'max_depth': 6, 'min_samples_leaf': 5} | Pencere F1=0.090, FPR=0.322 | Karar (N=6, th=0.35) F1=0.174, Prec=0.100, Rec=0.680, FPR=0.842, Gecikme=19.3s
+  -> RF tamamlandı (53.7 sn)
+
+--- Şema: LODO | Model: SVM ---
+  [cihaz_1] (26.3s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.070, FPR=0.310 | Karar (N=5, th=0.35) F1=0.222, Prec=0.132, Rec=0.692, FPR=0.797, Gecikme=16.0s
+  [cihaz_2] (34.8s) Param={'kernel': 'rbf', 'C': 2.0, 'gamma': 'scale'} | Pencere F1=0.100, FPR=0.399 | Karar (N=6, th=0.35) F1=0.145, Prec=0.089, Rec=0.402, FPR=0.568, Gecikme=13.9s
+  -> SVM tamamlandı (61.1 sn)
+
+--- Şema: BLOK | Model: RF ---
+  [egit_A_test_B] (16.8s) Param={'n_estimators': 100, 'max_depth': 6, 'min_samples_leaf': 2} | Pencere F1=0.093, FPR=0.295 | Karar (N=1, th=0.35) F1=0.183, Prec=0.114, Rec=0.466, FPR=0.485, Gecikme=21.2s
+  [egit_B_test_A] (31.9s) Param={'n_estimators': 100, 'max_depth': 6, 'min_samples_leaf': 2} | Pencere F1=0.009, FPR=0.023 | Karar (N=1, th=0.35) F1=0.154, Prec=0.127, Rec=0.195, FPR=0.297, Gecikme=71.1s
+  -> RF tamamlandı (48.7 sn)
+
+--- Şema: BLOK | Model: SVM ---
+  [egit_A_test_B] (6.1s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.180, FPR=0.468 | Karar (N=6, th=0.35) F1=0.159, Prec=0.094, Rec=0.520, FPR=0.674, Gecikme=14.5s
+  [egit_B_test_A] (41.1s) Param={'kernel': 'linear', 'C': 1.0} | Pencere F1=0.229, FPR=0.496 | Karar (N=1, th=0.35) F1=0.283, Prec=0.169, Rec=0.857, FPR=0.934, Gecikme=14.7s
+  -> SVM tamamlandı (47.2 sn)
+
+--- Şema: H2 | Model: RF ---
+  [h2_r0] (60.7s) Param={'n_estimators': 100, 'max_depth': 14, 'min_samples_leaf': 5} | Pencere F1=0.740, FPR=0.040 | Karar (N=6, th=0.50) F1=0.837, Prec=0.865, Rec=0.811, FPR=0.020, Gecikme=16.9s
+  [h2_r1] (60.2s) Param={'n_estimators': 100, 'max_depth': 14, 'min_samples_leaf': 5} | Pencere F1=0.722, FPR=0.052 | Karar (N=6, th=0.50) F1=0.804, Prec=0.809, Rec=0.799, FPR=0.030, Gecikme=40.9s
+  [h2_r2] (59.6s) Param={'n_estimators': 100, 'max_depth': 14, 'min_samples_leaf': 5} | Pencere F1=0.727, FPR=0.051 | Karar (N=6, th=0.50) F1=0.844, Prec=0.831, Rec=0.859, FPR=0.027, Gecikme=14.7s
+  [h2_r3] (58.1s) Param={'n_estimators': 50, 'max_depth': 14, 'min_samples_leaf': 2} | Pencere F1=0.725, FPR=0.039 | Karar (N=6, th=0.50) F1=0.805, Prec=0.835, Rec=0.777, FPR=0.024, Gecikme=29.0s
+  [h2_r4] (56.7s) Param={'n_estimators': 100, 'max_depth': 14, 'min_samples_leaf': 2} | Pencere F1=0.737, FPR=0.050 | Karar (N=6, th=0.45) F1=0.810, Prec=0.725, Rec=0.918, FPR=0.055, Gecikme=27.3s
+  -> RF tamamlandı (295.3 sn)
+
+--- Şema: H2 | Model: SVM ---
+  [h2_r0] (208.3s) Param={'kernel': 'rbf', 'C': 2.0, 'gamma': 'scale'} | Pencere F1=0.716, FPR=0.069 | Karar (N=6, th=0.55) F1=0.829, Prec=0.817, Rec=0.841, FPR=0.030, Gecikme=26.7s
+  [h2_r1] (229.5s) Param={'kernel': 'rbf', 'C': 2.0, 'gamma': 'scale'} | Pencere F1=0.694, FPR=0.073 | Karar (N=6, th=0.55) F1=0.806, Prec=0.795, Rec=0.818, FPR=0.033, Gecikme=21.9s
+  [h2_r2] (298.7s) Param={'kernel': 'rbf', 'C': 2.0, 'gamma': 'scale'} | Pencere F1=0.695, FPR=0.087 | Karar (N=6, th=0.50) F1=0.825, Prec=0.726, Rec=0.954, FPR=0.056, Gecikme=13.0s
+  [h2_r3] (346.3s) Param={'kernel': 'rbf', 'C': 2.0, 'gamma': 'scale'} | Pencere F1=0.716, FPR=0.074 | Karar (N=6, th=0.50) F1=0.809, Prec=0.725, Rec=0.915, FPR=0.055, Gecikme=24.2s
+  [h2_r4] (319.4s) Param={'kernel': 'rbf', 'C': 2.0, 'gamma': 'scale'} | Pencere F1=0.715, FPR=0.086 | Karar (N=6, th=0.55) F1=0.830, Prec=0.752, Rec=0.926, FPR=0.048, Gecikme=22.1s
+  -> SVM tamamlandı (1402.3 sn)
+
+=====================================================================
+GENEL ÖZET TABLOSU (Ortalama, Std ve %95 Bootstrap Güven Aralığı)
+=====================================================================
+sema model           duzey  f1_ort  f1_std  f1_ci95_alt  f1_ci95_ust  precision_ort  recall_ort  fpr_ort  fpr_std  fpr_ci95_alt  fpr_ci95_ust  bal_acc_ort  gecikme_ort_sn
+LOHO    RF Pencere (10 sn)  0.0329  0.0376       0.0093       0.0707         0.0536      0.0257   0.0680   0.0310        0.0434        0.0926       0.4788         10.0000
+LOHO    RF   Ardışık Karar  0.1488  0.0547       0.0973       0.1933         0.1058      0.3430   0.5794   0.1648        0.4130        0.6894       0.3818         45.5734
+LOHO   SVM Pencere (10 sn)  0.1863  0.1582       0.0569       0.3262         0.1201      0.4738   0.5630   0.3284        0.2353        0.7737       0.4554         10.0000
+LOHO   SVM   Ardışık Karar  0.2340  0.1462       0.1028       0.3628         0.1401      0.7703   0.8544   0.2447        0.6103        0.9851       0.4580         24.9305
+LODO    RF Pencere (10 sn)  0.0466  0.0620       0.0028       0.0904         0.0639      0.0799   0.1629   0.2252        0.0036        0.3221       0.4585         10.0000
+LODO    RF   Ardışık Karar  0.1220  0.0737       0.0700       0.1741         0.1122      0.3641   0.4508   0.5528        0.0599        0.8417       0.4566         50.1552
+LODO   SVM Pencere (10 sn)  0.0847  0.0214       0.0695       0.0998         0.0596      0.1525   0.3548   0.0631        0.3102        0.3994       0.3989         10.0000
+LODO   SVM   Ardışık Karar  0.1835  0.0542       0.1452       0.2218         0.1103      0.5471   0.6826   0.1621        0.5679        0.7973       0.4322         14.9306
+BLOK    RF Pencere (10 sn)  0.0509  0.0598       0.0087       0.0932         0.0550      0.0809   0.1594   0.1922        0.0235        0.2953       0.4607         10.0000
+BLOK    RF   Ardışık Karar  0.1684  0.0203       0.1540       0.1828         0.1205      0.3305   0.3911   0.1329        0.2971        0.4851       0.4697         46.1376
+BLOK   SVM Pencere (10 sn)  0.2043  0.0345       0.1799       0.2286         0.1351      0.4312   0.4819   0.0203        0.4676        0.4963       0.4746         10.0000
+BLOK   SVM   Ardışık Karar  0.2207  0.0879       0.1586       0.2829         0.1315      0.6890   0.8038   0.1841        0.6736        0.9340       0.4426         14.5943
+  H2    RF Pencere (10 sn)  0.7303  0.0079       0.7242       0.7364         0.7171      0.7451   0.0466   0.0064        0.0417        0.0514       0.8493         10.0000
+  H2    RF   Ardışık Karar  0.8200  0.0193       0.8054       0.8350         0.8127      0.8327   0.0313   0.0137        0.0231        0.0433       0.9007         25.7610
+  H2   SVM Pencere (10 sn)  0.7069  0.0117       0.6982       0.7156         0.6240      0.8166   0.0778   0.0081        0.0716        0.0839       0.8694         10.0000
+  H2   SVM   Ardışık Karar  0.8196  0.0114       0.8108       0.8285         0.7629      0.8906   0.0445   0.0122        0.0349        0.0540       0.9231         21.5871
+
+=== H1 İSTATİSTİKSEL KARŞILAŞTIRMA (LOHO Eşleştirilmiş Wilcoxon Testi) ===
+  pencere_f1: RF_ort=0.0329 vs SVM_ort=0.1863 | W=0.000, p=0.1250
+  karar_f1: RF_ort=0.1488 vs SVM_ort=0.2340 | W=1.000, p=0.2500
+  pencere_fpr: RF_ort=0.0680 vs SVM_ort=0.5630 | W=0.000, p=0.1250
+  karar_fpr: RF_ort=0.5794 vs SVM_ort=0.8544 | W=1.000, p=0.2500
+  NOT: Test edilen kovan sayısı n=4 olduğu için p-değerleri betimleyici bulgu olarak yorumlanmalıdır.
+
+=== H2 GENELLENEBİLİRLİK KARŞILAŞTIRMASI (LOHO vs H2) ===
+  RF: H2 (Aynı Kovan Rastgele) Karar F1=0.8200 -> LOHO (Yeni Kovan) Karar F1=0.1488 (Fark=+0.6712)
+  SVM: H2 (Aynı Kovan Rastgele) Karar F1=0.8196 -> LOHO (Yeni Kovan) Karar F1=0.2340 (Fark=+0.5856)
+
+=== ESP32 AKTARIMI İÇİN NİHAİ MODELLERİN KAYDEDİLMESİ ===
+  RF kaydedildi -> cikti_adim3\modeller\rf_esp32_hazir.joblib | Parametreler: {'n_estimators': 50, 'max_depth': 6, 'min_samples_leaf': 5} | Karar (N, eşik): (1, 0.35)
+  SVM kaydedildi -> cikti_adim3\modeller\svm_esp32_hazir.joblib | Parametreler: {'kernel': 'linear', 'C': 0.5} | Karar (N, eşik): (6, 0.45)
+
+Toplam süre: 64.8 dk | Tüm çıktılar kaydedildi -> C:\Projects\dataset1\cikti_adim3

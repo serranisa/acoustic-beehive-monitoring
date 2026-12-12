@@ -1,0 +1,41 @@
+=== Koşu etiketi: temel_hizli | şemalar: LOHO,H2 | modeller: RF,SVM ===
+Özellik sayısı: 26 (c0 dahil)
+[HIZLI] alt küme: 148 kayıt, 5166 pencere
+Pencere: 5166 | ham kayıt: 148 | kovanlar: [1, 3, 4, 5]
+Segment numarasında boşluk olan kayıt: 0 / 148 (0 ise pencere sırası tam kesintisiz)
+
+--- Şema: LOHO | Model: RF ---
+  [kovan_1] (2.8s) Param={'n_estimators': 20, 'max_depth': 10, 'min_samples_leaf': 2} | Pencere F1=0.000, FPR=0.000 | Karar (N=1, th=0.35) F1=0.045, Prec=0.073, Rec=0.032, FPR=0.048, Gecikme=195.0s
+  [kovan_3] (2.4s) Param={'n_estimators': 20, 'max_depth': 6, 'min_samples_leaf': 5} | Pencere F1=0.000, FPR=0.000 | Karar (N=1, th=0.35) F1=0.012, Prec=0.048, Rec=0.007, FPR=0.029, Gecikme=280.0s
+  [kovan_4] (2.4s) Param={'n_estimators': 20, 'max_depth': 6, 'min_samples_leaf': 5} | Pencere F1=0.140, FPR=0.432 | Karar (N=1, th=0.35) F1=0.191, Prec=0.110, Rec=0.745, FPR=0.818, Gecikme=20.0s
+  [kovan_5] (2.4s) Param={'n_estimators': 20, 'max_depth': 6, 'min_samples_leaf': 5} | Pencere F1=0.000, FPR=0.006 | Karar (N=6, th=0.35) F1=0.256, Prec=0.786, Rec=0.153, FPR=0.019, Gecikme=175.0s
+
+--- Şema: LOHO | Model: SVM ---
+  [kovan_1] (1.7s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.000, FPR=0.022 | Karar (N=6, th=0.55) F1=0.000, Prec=0.000, Rec=0.000, FPR=0.006, Gecikme=60.0s
+  [kovan_3] (2.1s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.229, FPR=0.596 | Karar (N=5, th=0.35) F1=0.277, Prec=0.170, Rec=0.757, FPR=0.786, Gecikme=52.5s
+  [kovan_4] (1.5s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.217, FPR=0.796 | Karar (N=6, th=0.35) F1=0.224, Prec=0.126, Rec=1.000, FPR=0.938, Gecikme=10.0s
+  [kovan_5] (2.2s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.554, FPR=0.401 | Karar (N=6, th=0.35) F1=0.483, Prec=0.320, Rec=0.986, FPR=0.932, Gecikme=10.0s
+
+--- Şema: H2 | Model: RF ---
+  [h2_r0] (2.5s) Param={'n_estimators': 20, 'max_depth': 10, 'min_samples_leaf': 2} | Pencere F1=0.387, FPR=0.095 | Karar (N=5, th=0.35) F1=0.496, Prec=0.437, Rec=0.574, FPR=0.120, Gecikme=20.0s
+  [h2_r1] (2.3s) Param={'n_estimators': 20, 'max_depth': 10, 'min_samples_leaf': 2} | Pencere F1=0.233, FPR=0.043 | Karar (N=6, th=0.35) F1=0.511, Prec=0.533, Rec=0.491, FPR=0.096, Gecikme=36.0s
+  [h2_r2] (2.3s) Param={'n_estimators': 20, 'max_depth': 10, 'min_samples_leaf': 2} | Pencere F1=0.554, FPR=0.038 | Karar (N=1, th=0.35) F1=0.651, Prec=0.687, Rec=0.619, FPR=0.099, Gecikme=10.0s
+  [h2_r3] (2.2s) Param={'n_estimators': 20, 'max_depth': 10, 'min_samples_leaf': 2} | Pencere F1=0.370, FPR=0.043 | Karar (N=6, th=0.35) F1=0.500, Prec=0.496, Rec=0.504, FPR=0.114, Gecikme=46.7s
+  [h2_r4] (2.3s) Param={'n_estimators': 20, 'max_depth': 10, 'min_samples_leaf': 2} | Pencere F1=0.546, FPR=0.111 | Karar (N=6, th=0.35) F1=0.396, Prec=0.247, Rec=0.986, FPR=0.257, Gecikme=15.0s
+
+--- Şema: H2 | Model: SVM ---
+  [h2_r0] (2.8s) Param={'kernel': 'rbf', 'C': 1.0, 'gamma': 'scale'} | Pencere F1=0.384, FPR=0.110 | Karar (N=6, th=0.45) F1=0.390, Prec=0.366, Rec=0.417, FPR=0.117, Gecikme=15.0s
+  [h2_r1] (2.6s) Param={'kernel': 'rbf', 'C': 1.0, 'gamma': 'scale'} | Pencere F1=0.458, FPR=0.069 | Karar (N=6, th=0.45) F1=0.562, Prec=0.620, Rec=0.514, FPR=0.070, Gecikme=98.0s
+  [h2_r2] (1.8s) Param={'kernel': 'linear', 'C': 0.5} | Pencere F1=0.549, FPR=0.192 | Karar (N=5, th=0.45) F1=0.580, Prec=0.461, Rec=0.782, FPR=0.322, Gecikme=57.1s
+  [h2_r3] (2.6s) Param={'kernel': 'rbf', 'C': 1.0, 'gamma': 'scale'} | Pencere F1=0.421, FPR=0.046 | Karar (N=6, th=0.50) F1=0.447, Prec=0.755, Rec=0.317, FPR=0.023, Gecikme=106.0s
+  [h2_r4] (3.1s) Param={'kernel': 'rbf', 'C': 1.0, 'gamma': 'scale'} | Pencere F1=0.543, FPR=0.115 | Karar (N=6, th=0.45) F1=0.538, Prec=0.370, Rec=0.986, FPR=0.144, Gecikme=15.0s
+
+=== ÖZET (katlar arası ortalama) ===
+            pencere_f1  pencere_fpr  karar_f1  karar_fpr  karar_recall  karar_bal_acc
+sema model                                                                           
+H2   RF         0.4180       0.0658    0.5107     0.1375        0.6348         0.7487
+     SVM        0.4708       0.1065    0.5033     0.1353        0.6032         0.7339
+LOHO RF         0.0349       0.1095    0.1260     0.2286        0.2344         0.5029
+     SVM        0.2502       0.4538    0.2461     0.6657        0.6858         0.5100
+
+Toplam süre: 0.7 dk | Kaydedildi -> C:\Projects\dataset1\cikti_adim4\temel_hizli

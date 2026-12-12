@@ -1,0 +1,27 @@
+Okunan skor dosyaları: 18 kat | şema/model: [('H2', 'RF'), ('H2', 'SVM'), ('LOHO', 'RF'), ('LOHO', 'SVM')]
+
+=== EĞİTİMDE GÖRÜLMEYEN KOVAN (LOHO) ===
+Kovan | Model | Ana arısız payı (pencere) | ROC-AUC pencere | ROC-AUC kayıt [%95 GA] | PR-AUC pencere (şans) | PR-AUC kayıt (şans)
+    1 | RF  | 0.11 | 0.28 | 0.21 [0.15-0.28] | 0.07 (0.11) | 0.07 (0.11)
+    1 | SVM | 0.11 | 0.23 | 0.21 [0.16-0.27] | 0.07 (0.11) | 0.07 (0.11)
+    3 | RF  | 0.14 | 0.30 | 0.23 [0.14-0.33] | 0.10 (0.14) | 0.09 (0.14)
+    3 | SVM | 0.14 | 0.44 | 0.44 [0.31-0.56] | 0.13 (0.14) | 0.14 (0.14)
+    4 | RF  | 0.12 | 0.40 | 0.35 [0.26-0.43] | 0.10 (0.12) | 0.10 (0.12)
+    4 | SVM | 0.12 | 0.22 | 0.16 [0.13-0.20] | 0.08 (0.12) | 0.07 (0.12)
+    5 | RF  | 0.26 | 0.44 | 0.43 [0.32-0.55] | 0.21 (0.26) | 0.22 (0.26)
+    5 | SVM | 0.26 | 0.44 | 0.45 [0.32-0.58] | 0.23 (0.26) | 0.25 (0.26)
+
+=== AYNI KOVANDAN RASTGELE TEST (H2, 5 tekrarın ort ± std) ===
+Kovan | Model | Ana arısız payı (pencere) | ROC-AUC pencere | ROC-AUC kayıt [%95 GA] | PR-AUC pencere (şans) | PR-AUC kayıt (şans)
+    1 | RF  | 0.11 | 0.89 ± 0.02 | 0.98 ± 0.01 | 0.64 (0.11) | 0.85 (0.11)
+    1 | SVM | 0.11 | 0.90 ± 0.02 | 0.97 ± 0.02 | 0.58 (0.11) | 0.81 (0.11)
+    3 | RF  | 0.15 | 0.96 ± 0.01 | 0.99 ± 0.01 | 0.83 (0.15) | 0.91 (0.15)
+    3 | SVM | 0.15 | 0.96 ± 0.01 | 1.00 ± 0.00 | 0.87 (0.15) | 0.99 (0.15)
+    4 | RF  | 0.13 | 0.97 ± 0.01 | 0.99 ± 0.01 | 0.83 (0.13) | 0.94 (0.12)
+    4 | SVM | 0.13 | 0.96 ± 0.02 | 0.99 ± 0.01 | 0.81 (0.13) | 0.95 (0.12)
+    5 | RF  | 0.25 | 0.90 ± 0.02 | 0.96 ± 0.02 | 0.78 (0.25) | 0.91 (0.25)
+    5 | SVM | 0.25 | 0.91 ± 0.03 | 0.97 ± 0.02 | 0.69 (0.25) | 0.92 (0.25)
+
+OKUMA REHBERİ: ROC-AUC ~0,50 -> model iki sınıfı ayıramıyor; <0,50 -> sıralamayı tersine yapıyor.
+PR-AUC'yi parantez içindeki şans düzeyiyle (ana arısız payı) karşılaştırın.
+Kaydedildi -> C:\Projects\dataset1\cikti_adim4\c0siz\analiz1

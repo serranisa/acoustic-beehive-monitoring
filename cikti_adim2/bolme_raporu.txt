@@ -1,0 +1,36 @@
+Pencere: 42600 | ham kayıt: 1222 | kovanlar: [1, 3, 4, 5] | cihazlar: [1, 2]
+
+=== 1) LOHO (ana analiz): her kat = test edilen kovan ===
+         egitim_kayit_arili  egitim_kayit_arisiz  test_kayit_arili  test_kayit_arisiz  egitim_pencere_arili  egitim_pencere_arisiz  test_pencere_arili  test_pencere_arisiz  kayit_sizintisi  iki_sinif_test  iki_sinif_egitim
+kat                                                                                                                                                                                                                           
+kovan_1                 625                  105               439                 53                 21774                   3768               15150                 1908                0            True              True
+kovan_3                 902                  131               162                 27                 31116                   4704                5808                  972                0            True              True
+kovan_4                 673                  105               391                 53                 23550                   3774               13374                 1902                0            True              True
+kovan_5                 992                  133                72                 25                 34332                   4782                2592                  894                0            True              True
+-> KONTROL: sızıntı yok, her katta eğitim ve testte iki sınıf var.
+
+=== 2) LODO (ek): her kat = test edilen cihaz ===
+         egitim_kayit_arili  egitim_kayit_arisiz  test_kayit_arili  test_kayit_arisiz  egitim_pencere_arili  egitim_pencere_arisiz  test_pencere_arili  test_pencere_arisiz  kayit_sizintisi  iki_sinif_test  iki_sinif_egitim
+kat                                                                                                                                                                                                                           
+cihaz_1                 601                   80               463                 78                 20958                   2880               15966                 2796                0            True              True
+cihaz_2                 463                   78               601                 80                 15966                   2796               20958                 2880                0            True              True
+-> KONTROL: sızıntı yok, her katta eğitim ve testte iki sınıf var.
+
+=== 3) Zaman bloğu (ek): A={3,5} <-> B={1,4} ===
+               egitim_kayit_arili  egitim_kayit_arisiz  test_kayit_arili  test_kayit_arisiz  egitim_pencere_arili  egitim_pencere_arisiz  test_pencere_arili  test_pencere_arisiz  kayit_sizintisi  iki_sinif_test  iki_sinif_egitim
+kat                                                                                                                                                                                                                                 
+egit_A_test_B                 234                   52               830                106                  8400                   1866               28524                 3810                0            True              True
+egit_B_test_A                 830                  106               234                 52                 28524                   3810                8400                 1866                0            True              True
+-> KONTROL: sızıntı yok, her katta eğitim ve testte iki sınıf var.
+
+=== 4) H2: aynı kovandan rastgele (kayıt düzeyinde), 5 tekrar, test oranı 0.2 ===
+          egitim_kayit_arili  egitim_kayit_arisiz  test_kayit_arili  test_kayit_arisiz  egitim_pencere_arili  egitim_pencere_arisiz  test_pencere_arili  test_pencere_arisiz  kayit_sizintisi  iki_sinif_test  iki_sinif_egitim
+kat                                                                                                                                                                                                                            
+tekrar_0                 849                  125               215                 33                 29430                   4488                7494                 1188                0            True              True
+tekrar_1                 849                  125               215                 33                 29418                   4494                7506                 1182                0            True              True
+tekrar_2                 849                  125               215                 33                 29346                   4488                7578                 1188                0            True              True
+tekrar_3                 849                  125               215                 33                 29406                   4494                7518                 1182                0            True              True
+tekrar_4                 849                  125               215                 33                 29394                   4488                7530                 1188                0            True              True
+-> KONTROL: sızıntı yok, her katta eğitim ve testte iki sınıf var.
+
+NOT: Hiperparametre seçimi yalnızca EĞİTİM kovanları içinde yapılacak (iç içe leave-one-hive-out); test katı model/eşik seçiminde kullanılmayacak.

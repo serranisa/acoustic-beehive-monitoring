@@ -1,0 +1,92 @@
+=== analiz2_c0siz | pencere: 42600 | kayıt: 1222 | özellik: 24 (c0 çıkarıldı) ===
+1) Kovan kimliği | kayıt gruplu 5 kat | RF: şans 0.400 | pencere doğruluğu 0.988 | dengeli 0.981 | kayıt doğruluğu 0.998 (n_pencere=42600, n_kayıt=1222)
+1) Kovan kimliği | kayıt gruplu 5 kat | SVM: şans 0.400 | pencere doğruluğu 0.992 | dengeli 0.990 | kayıt doğruluğu 0.998 (n_pencere=42600, n_kayıt=1222)
+2) Kovan kimliği | zaman sırası (ilk %70 -> son %30) | RF: şans 0.400 | pencere doğruluğu 0.979 | dengeli 0.969 | kayıt doğruluğu 0.986 (n_pencere=12108, n_kayıt=367)
+2) Kovan kimliği | zaman sırası (ilk %70 -> son %30) | SVM: şans 0.400 | pencere doğruluğu 0.994 | dengeli 0.990 | kayıt doğruluğu 0.997 (n_pencere=12108, n_kayıt=367)
+3) Kovan kimliği | yalnızca ana arılı kayıtlar | RF: şans 0.410 | pencere doğruluğu 0.989 | dengeli 0.982 | kayıt doğruluğu 0.997 (n_pencere=36924, n_kayıt=1064)
+3) Kovan kimliği | yalnızca ana arılı kayıtlar | SVM: şans 0.410 | pencere doğruluğu 0.991 | dengeli 0.989 | kayıt doğruluğu 0.998 (n_pencere=36924, n_kayıt=1064)
+4) Kovan kimliği | yalnızca ana arısız kayıtlar | RF: şans 0.336 | pencere doğruluğu 0.989 | dengeli 0.985 | kayıt doğruluğu 1.000 (n_pencere=5676, n_kayıt=158)
+4) Kovan kimliği | yalnızca ana arısız kayıtlar | SVM: şans 0.336 | pencere doğruluğu 0.993 | dengeli 0.991 | kayıt doğruluğu 1.000 (n_pencere=5676, n_kayıt=158)
+5) Cihaz kimliği | kayıt gruplu 5 kat | RF: şans 0.560 | pencere doğruluğu 0.995 | dengeli 0.995 | kayıt doğruluğu 0.998 (n_pencere=42600, n_kayıt=1222)
+5) Cihaz kimliği | kayıt gruplu 5 kat | SVM: şans 0.560 | pencere doğruluğu 0.991 | dengeli 0.991 | kayıt doğruluğu 0.997 (n_pencere=42600, n_kayıt=1222)
+6) Cihaz kimliği | bir kovan dışarıda (yeni kovanda cihaz) | RF: şans 0.560 | pencere doğruluğu 0.476 | dengeli 0.454 | kayıt doğruluğu 0.461 (n_pencere=42600, n_kayıt=1222)
+6) Cihaz kimliği | bir kovan dışarıda (yeni kovanda cihaz) | SVM: şans 0.560 | pencere doğruluğu 0.317 | dengeli 0.309 | kayıt doğruluğu 0.289 (n_pencere=42600, n_kayıt=1222)
+
+=== 7) HANGİ KOVANA BENZİYOR? (bir kovan dışarıda; pencerelerin yüzde kaçı hangi gruba benzetildi) ===
+kardeş = aynı cihaz, başka dalga | ikiz = aynı dalga (aynı günlerde ana arısız), başka cihaz | karşıt = ikisi de farklı
+ etiket_alt_kumesi model  test_kovani  cihaz dalga  kardes_ayni_cihaz  ikiz_ayni_dalga  karsit
+             hepsi    RF            1      2     B               66.7             32.9     0.5
+             hepsi    RF            3      2     A               99.0              0.3     0.7
+             hepsi    RF            4      1     B               11.1             88.8     0.2
+             hepsi    RF            5      1     A               56.0             34.2     9.8
+             hepsi   SVM            1      2     B               12.9             87.1     0.1
+             hepsi   SVM            3      2     A               72.3             27.6     0.0
+             hepsi   SVM            4      1     B               12.9             86.9     0.2
+             hepsi   SVM            5      1     A               12.8             85.5     1.7
+yalnizca_ana_arili    RF            1      2     B               65.1             34.3     0.6
+yalnizca_ana_arili    RF            3      2     A               99.3              0.1     0.6
+yalnizca_ana_arili    RF            4      1     B                4.7             95.2     0.1
+yalnizca_ana_arili    RF            5      1     A               51.2             34.5    14.3
+yalnizca_ana_arili   SVM            1      2     B               10.0             89.9     0.1
+yalnizca_ana_arili   SVM            3      2     A               85.3             14.7     0.1
+yalnizca_ana_arili   SVM            4      1     B                7.1             92.8     0.2
+yalnizca_ana_arili   SVM            5      1     A               10.1             87.5     2.4
+
+=== KARIŞIKLIK TABLOLARI (satır = gerçek, sütun = tahmin; pencere düzeyi) ===
+
+1) Kovan kimliği | kayıt gruplu 5 kat | RF
+          tahmin_1  tahmin_3  tahmin_4  tahmin_5
+gercek_1     16883        26       136        13
+gercek_3        84      6667        27         2
+gercek_4        41         0     15217        18
+gercek_5         6         2       144      3334
+
+1) Kovan kimliği | kayıt gruplu 5 kat | SVM
+          tahmin_1  tahmin_3  tahmin_4  tahmin_5
+gercek_1     16915        44        90         9
+gercek_3        20      6755         3         2
+gercek_4        63         6     15180        27
+gercek_5         8        10        62      3406
+
+2) Kovan kimliği | zaman sırası (ilk %70 -> son %30) | RF
+          tahmin_1  tahmin_3  tahmin_4  tahmin_5
+gercek_1      4816        23         9         0
+gercek_3       102      1923        18         3
+gercek_4        56         0      4114         0
+gercek_5         3         1        43       997
+
+2) Kovan kimliği | zaman sırası (ilk %70 -> son %30) | SVM
+          tahmin_1  tahmin_3  tahmin_4  tahmin_5
+gercek_1      4834         5         6         3
+gercek_3        18      2026         0         2
+gercek_4        10         5      4155         0
+gercek_5         0         9        14      1021
+
+3) Kovan kimliği | yalnızca ana arılı kayıtlar | RF
+          tahmin_1  tahmin_3  tahmin_4  tahmin_5
+gercek_1     15000        14       126        10
+gercek_3        67      5718        23         0
+gercek_4        46         0     13315        13
+gercek_5         6         3        99      2484
+
+3) Kovan kimliği | yalnızca ana arılı kayıtlar | SVM
+          tahmin_1  tahmin_3  tahmin_4  tahmin_5
+gercek_1     15005        35       101         9
+gercek_3        21      5784         3         0
+gercek_4        79         1     13279        15
+gercek_5         7        14        41      2530
+
+6) Cihaz kimliği | bir kovan dışarıda (yeni kovanda cihaz) | RF
+          tahmin_1  tahmin_2
+gercek_1      5006     13756
+gercek_2      8555     15283
+
+6) Cihaz kimliği | bir kovan dışarıda (yeni kovanda cihaz) | SVM
+          tahmin_1  tahmin_2
+gercek_1      4542     14220
+gercek_2     14893      8945
+
+OKUMA REHBERİ: doğruluk şans düzeyinin çok üstündeyse özellikler o kimliği taşıyor demektir.
+Bu, modelin ana arı etiketi yerine kimliği kullandığını TEK BAŞINA kanıtlamaz; LOHO/H2 farkıyla birlikte yorumlanır.
+
+Toplam süre: 1.6 dk | Kaydedildi -> C:\Projects\dataset1\cikti_adim4\analiz2_c0siz

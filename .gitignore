@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+sound_files/
+*.wav
+*.raw
+*.zip
+*.gz
+ozellikler_mfcc.csv
+*ozellikler*.csv
+__meta.json
+.DS_Store
+Thumbs.db
+.vscode/

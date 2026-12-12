@@ -1,0 +1,19 @@
+{
+  "sr": 16000,
+  "win_s": 10.0,
+  "n_mfcc": 13,
+  "n_fft": 1024,
+  "hop": 512,
+  "n_mels": 40,
+  "fmin": 20.0,
+  "fmax": 8000.0,
+  "center": false,
+  "window": "hann",
+  "power": 2.0,
+  "log": "10*log10(max(S,1e-10)), top_db=None",
+  "dct": "DCT-II ortonormal",
+  "ozet": "katsayıların zaman boyunca ortalaması ve std (ddof=0)",
+  "sessiz_esik_rms": 0.0001,
+  "ozellik_sayisi": 26,
+  "librosa_ile_cikarildi": true
+}

@@ -1,0 +1,96 @@
+CSV satır x kolon: (1275, 23)
+Kolonlar: device, hive number, date, hive temp, hive humidity, hive pressure, weather temp, weather humidity, weather pressure, wind speed, gust speed, weatherID, cloud coverage, rain, lat, long, file name, queen presence, queen acceptance, frames, target, time, queen status
+Kolonlar -> kovan: hive number | etiket: queen presence | dosya: file name | cihaz: device
+
+'queen presence' ham değerleri: {1: 1117, 0: 158}
+!! KONTROL: '1 = ana arı VAR' varsayıldı; Kaggle sütun açıklamasıyla teyit edin.
+
+--- 'queen acceptance' dağılımı ve 'queen presence' ile çapraz tablo ---
+queen presence      0    1
+queen acceptance          
+0                 158    0
+1                   0  259
+2                   0  858
+
+--- 'queen status' dağılımı ve 'queen presence' ile çapraz tablo ---
+queen presence    0    1
+queen status            
+0                 0  179
+1               158    0
+2                 0  259
+3                 0  679
+
+--- 'target' dağılımı ve 'queen presence' ile çapraz tablo ---
+queen presence   0    1
+target                 
+0               80   31
+1               78    0
+2                0   91
+3                0  368
+4                0  168
+5                0  459
+
+CSV satırı: 1275 | benzersiz kayıt adı: 1275 | yinelenen ad içeren satır: 0
+
+Toplam .wav segment: 7100 | '__segmentN' kalıbına uymayan: 0
+CSV'de karşılığı olan segment: 7100 | yetim (CSV'de karşılığı yok): 0
+En az 1 segmenti olan CSV kaydı: 1222 / 1275 | segmenti hiç olmayan: 53
+Kayıt başına segment sayısı: {'count': 1222.0, 'mean': 5.81, 'std': 0.79, 'min': 1.0, '25%': 6.0, '50%': 6.0, '75%': 6.0, 'max': 6.0}
+Kayıt başına segment sayısı dağılımı (segment sayısı: kayıt adedi): {1: 17, 2: 10, 3: 14, 4: 11, 5: 43, 6: 1127}
+
+SEGMENTİ OLMAYAN 53 kaydın kovan x etiket dağılımı (analiz dışı kalacak):
+label_queenless  ana_arili  ana_arisiz  toplam  iki_etiket_var
+hive_id                                                       
+1                       26           0      26           False
+4                       27           0      27           False
+Bu kayıtların zaman aralığı: 2022-06-14 23:18:18 -> 2022-07-15 10:16:19
+
+KOVAN x ETİKET - KAYIT düzeyi (segmenti olan CSV satırları):
+label_queenless  ana_arili  ana_arisiz  toplam  iki_etiket_var
+hive_id                                                       
+1                      439          53     492            True
+3                      162          27     189            True
+4                      391          53     444            True
+5                       72          25      97            True
+
+KOVAN x ETİKET - SEGMENT düzeyi (eğitim/test örneği sayısı):
+label_queenless  ana_arili  ana_arisiz  toplam  iki_etiket_var
+hive_id                                                       
+1                     2525         318    2843            True
+3                      968         162    1130            True
+4                     2229         317    2546            True
+5                      432         149     581            True
+
+Kovan kimlikleri: [1, 3, 4, 5]
+Leave-one-hive-out teste uygun kovanlar (iki etiket de var): [1, 3, 4, 5]
+Segment düzeyinde sınıf oranı (ana arısız): 0.133
+
+Dosya adındaki son ek (_1, _2 ...) x kovan numarası:
+hive_id        1    3    4   5
+name_suffix                   
+1              0    0  471  97
+2            518  189    0   0
+
+Dosya adındaki son ek x 'device':
+device         1    2
+name_suffix          
+1            568    0
+2              0  707
+
+Kovan/etiket bazında kayıt zamanı (dosya adından) - gün etkisi kontrolü:
+                                        min                 max  count
+hive_id label_queenless                                               
+1       0.0             2022-06-14 20:15:04 2022-07-15 15:28:21    439
+        1.0             2022-06-25 15:04:33 2022-06-27 18:13:28     53
+3       0.0             2022-06-05 17:41:01 2022-06-13 16:45:02    162
+        1.0             2022-06-08 14:52:43 2022-06-09 17:03:21     27
+4       0.0             2022-06-24 10:03:35 2022-07-15 15:12:01    391
+        1.0             2022-06-25 15:04:12 2022-06-27 18:14:49     53
+5       0.0             2022-06-08 14:52:28 2022-06-14 17:49:06     72
+        1.0             2022-06-08 17:21:53 2022-06-09 17:03:35     25
+
+(Ses başlıkları 'soundfile' ile okunuyor)
+Örnekleme frekansı: {22050: 7100}
+Kanal sayısı: {1: 7100}
+Segment süresi (sn): {'count': 7100.0, 'mean': 60.0, 'std': 0.0, 'min': 60.0, '25%': 60.0, '50%': 60.0, '75%': 60.0, 'max': 60.0}
+Okunamayan segment: 0
